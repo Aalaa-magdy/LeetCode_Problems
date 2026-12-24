@@ -8,17 +8,8 @@ public:
 
         if (sum == target) {
 
-            bool exists = false;
-
-            for (auto v : result) {
-                if (v == current) {
-                    exists = true;
-                    break;
-                }
-            }
-
-            if (!exists)
-                result.push_back(current);
+        
+             result.push_back(current);
 
             return;
         }
